@@ -85,3 +85,6 @@ The analysis helps identify:
 
 ## Conclusion
 This project demonstrates how Tableau can be used to analyze industrial telemetry data, measure potential machine downtime, identify operational issues, and support data-driven maintenance decisions.
+
+Add A new analysis file.
+
